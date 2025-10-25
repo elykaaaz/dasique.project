@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dasique</title>
+  <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <!-- === Preloader === -->
+<div id="preloader">
+  <div class="loader">
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+</div>
+
+<script src="https://unpkg.com/lucide@latest"></script>
+
+
+  <!-- Sticky left tab -->
+  <button class="sticky-tab" id="stickyTab" aria-controls="subscribeModal">Get Free Gifts</button>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="topbar">Free shipping on orders over $60</div>
+
+    <nav class="navbar container" aria-label="Top navigation">
+      <div class="nav-left">
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-label="Toggle menu">☰</button>
+        <a class="brand" href="#">Dasique</a>
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">NEW</a></li>
+        <li><a href="#gift-section">GIFTING</a></li>
+        <li><a href="#best-seller">BEST SELLERS</a></li>
+        <li><a href="#join">US</a></li>
+        <li><a href="#bestseller-section">BEST CHOICE</a></li>
+      </ul>
+
+    <div class="icons">
+    <i data-lucide="search"></i>
+    <i data-lucide="shopping-bag"></i>
+    <i data-lucide="user"></i>
+  </div>
+</nav>
+
+<script>
+  lucide.createIcons();
+</script>
+ 
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO carousel -->
+<section class="hero" id="hero">
+    <div class="carousel" id="heroCarousel" aria-roledescription="carousel" aria-label="Главная карусель">
+      <div class="slide active" data-index="0" aria-hidden="false">
+        <div class="slide-left">
+          <small class="meta">OCT 16 — OCT 22</small>
+          <h1>A Sweet 9th Birthday</h1>
+          <p>It’s our 9th anniversary! Join the party with sparkling deals and charming gifts you won't want to miss.</p>
+          <div class="cta-row">
+            <a class="btn primary" href="#">COMING SOON</a>
+            <a class="btn ghost" href="#">SHOP THE LOOK</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide" data-index="1" aria-hidden="true">
+        <div class="slide-left">
+          <small class="meta">NEW</small>
+          <h1>Make Every Gift a Fairytale</h1>
+          <p>Hand-finished pieces with magical packaging — crafted for dreamers.</p>
+          <div class="cta-row">
+            <a class="btn primary" href="#">MAKE A WISH</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- controls -->
+      <button class="carousel-arrow prev" data-action="prev" aria-label="Previous slide">‹</button>
+      <button class="carousel-arrow next" data-action="next" aria-label="Next slide">›</button>
+
+      <div class="carousel-dots" role="tablist" id="heroDots"></div>
+    </div>
+  </section>
+
+
+<section class="gift-section" id="gift-section">
+  <div class="gift-left">
+    <img src="./img/5_1.webp" alt="Gift Banner">
+  </div>
+
+  <div class="gift-right">
+    <div class="gift-header">
+      <h1>Ready-To-Gift</h1>
+      <p>Gift sets are here for you &amp; everyone on your list</p>
+      <button class="view-btn">VIEW FULL COLLECTION</button>
+    </div>
+
+    <div class="carousel-container">
+      <!-- уникальные id для стрелок -->
+      <button class="carousel-btn prev" id="giftPrev" aria-label="Prev">&#10094;</button>
+
+      <!-- ВАЖНО: viewport — именно он скрывает лишние карточки -->
+      <div class="gift-carousel-viewport">
+        <div class="gift-carousel" id="giftCarouselTrack">
+        <!-- Product 1 -->
+        <div class="gift-card">
+          <div class="product-image">
+            <img src="./img/01_37390c4f-af28-45f7-a89f-71ae470600b8.webp" alt="">
+            <div class="hover-icons">
+         <div class="search-icon">  <i data-lucide="shopping-bag"></i></div>
+              <button class="choice-btn">Choice Options</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <p class="value">VALUE $62</p>
+            <h3>Strawberry Kiss Delight Set</h3>
+            <p class="price"><span class="old">$62.00</span> <span class="new">$36.00</span></p>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="gift-card">
+          <div class="product-image">
+            <img src="./img/20250910-180353.webp" alt="">
+            <div class="hover-icons">
+                  <div class="search-icon">  <i data-lucide="shopping-bag"></i></div>
+              <button class="choice-btn">Choice Options</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <p class="value">VALUE $96</p>
+            <h3>Lunar Luster Spellbook Set</h3>
+            <p class="price"><span class="old">$96.00</span> <span class="new">$62.00</span></p>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="gift-card">
+          <div class="product-image">
+            <img src="./img/S01_7b0d84b3-ba2b-4d59-8983-99856b259e42.webp" alt="">
+            <div class="hover-icons">
+                   <div class="search-icon">  <i data-lucide="shopping-bag"></i></div>
+              <button class="choice-btn">Choice Options</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <p class="value">VALUE $194</p>
+            <h3>Patisserie Charm Set</h3>
+            <p class="price"><span class="old">$194.00</span> <span class="new">$125.00</span></p>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="gift-card">
+          <div class="product-image">
+            <img src="./img/1_45d8f3b6-457a-4093-8e5c-2c91504cf904.webp" alt="">
+            <div class="hover-icons">
+              <div class="search-icon">  <i data-lucide="shopping-bag"></i></div>
+              <button class="choice-btn">Choice Options</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <p class="value">VALUE $75</p>
+            <h3>Angel Collection</h3>
+            <p class="price"><span class="old">$75.00</span> <span class="new">$50.00</span></p>
+          </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="gift-card">
+          <div class="product-image">
+            <img src="./img/01_fc767967-39e8-42e3-9156-5c8690f88e02.webp" alt="">
+            <div class="hover-icons">
+            <div class="search-icon">  <i data-lucide="shopping-bag"></i></div>
+              <button class="choice-btn">Choice Options</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <p class="value">VALUE $90</p>
+            <h3>Dreamy Rose Box</h3>
+            <p class="price"><span class="old">$90.00</span> <span class="new">$59.00</span></p>
+          </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="gift-card">
+          <div class="product-image">
+            <img src="./img/2_61a4979d-39c2-4ea4-a864-c285ea9577ee.webp" alt="">
+            <div class="hover-icons">
+           <div class="search-icon">  <i data-lucide="shopping-bag"></i></div>
+              <button class="choice-btn">Choice Options</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <p class="value">VALUE $110</p>
+            <h3>Golden Fantasy Set</h3>
+            <p class="price"><span class="old">$110.00</span> <span class="new">$85.00</span></p>
+          </div>
+        </div>
+          </div>
+  </div>
+
+   <button class="carousel-btn next" id="giftNext" aria-label="Next">&#10095;</button>
+    </div>
+  </div>
+  <script>
+  lucide.createIcons();
+</script>
+ 
+      </div>
+</section>
+
+
+<section class="video-section" id="best-seller">
+  <div class="video-gallery">
+    <div class="video-item">
+    <div class="video-wrapper">
+      <video src="./video/优0206madddnot口红（推荐放首页.mp4" autoplay muted loop></video>
+      <div class="video-label">Lip Gloss</div>
+    </div>
+  </div>
+
+  <div class="video-item">
+    <div class="video-wrapper">
+      <video src="./video/ookIpSFDNIDAoyQAA2KAfsEePHE3juXLIGLe4D.mp4" autoplay muted loop></video>
+      <div class="video-label">Perfume</div>
+    </div>
+  </div>
+  
+  <div class="video-item">
+    <div class="video-wrapper">
+      <video src="./video/oMAxIiFcHOALBnBRdViahWEQ88lGbq7NBEivh.mp4" autoplay muted loop></video>
+      <div class="video-label">Blush</div>
+    </div>
+  </div>
+  <div class="video-item">
+    <div class="video-wrapper">
+      <video src="./video/oslvPqc3eBmINAiR6DWEJxIQFXE2QSfxEH0Biy.mp4" autoplay muted loop></video>
+      <div class="video-label">Face Powder</div>
+    </div>
+  </div>
+      <div class="video-item">
+    <div class="video-wrapper">
+      <video src="./video/ok2KGeftIIyeE03eBQPgLE4UI9jbAEBsKGREhz.mp4" autoplay muted loop></video>
+      <div class="video-label">Eyeshadow Palette</div>
+    </div>
+  </div>
+</section>
+  
+
+
+
+<section class="reward-section" id="join">
+  <div class="reward-right">
+    <img src="./img/20250103-180022.webp" alt="Happy girls celebrating" />
+  </div>
+
+  <div class="reward-left">
+    <p class="reward-subtitle">Want to feature your brand with us?</p>
+    <h2 class="reward-title">Fill out the form and we’ll contact you shortly.</h2>
+    <button class="reward-btn">JOIN NOW</button>
+  </div>
+</section>
+
+<section class="bestseller-section" id="bestseller-section">
+  <div class="bestseller-left">
+    <div class="bestseller-header">
+      <h1>Shop Our Bestsellers</h1>
+      <p>Discover our most-loved collections, crafted for you</p>
+      <button class="view-btn">VIEW FULL COLLECTION</button>
+    </div>
+
+    <div class="carousel-container">
+      <button class="carousel-btn prev" id="bestsellerPrev" aria-label="Prev">&#10094;</button>
+
+      <div class="bestseller-carousel-viewport">
+        <div class="bestseller-carousel" id="bestsellerCarouselTrack">
+
+          <!-- Product 1 -->
+          <div class="bestseller-card">
+            <div class="product-image">
+              <img src="./img/21.webp" alt="Product 1">
+              <div class="hover-icons">
+               <div class="search-icon">  <i data-lucide="shopping-bag"></i></div>
+                <button class="choice-btn">Choice Options</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="value">VALUE $62</p>
+              <h3>Strawberry Kiss Delight Set</h3>
+              <p class="price"><span class="old">$62.00</span> <span class="new">$36.00</span></p>
+            </div>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="bestseller-card">
+            <div class="product-image">
+              <img src="./img/22.webp" alt="Product 2">
+              <div class="hover-icons">
+              <div class="search-icon">  <i data-lucide="shopping-bag"></i></div>
+                <button class="choice-btn">Choice Options</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="value">VALUE $96</p>
+              <h3>Lunar Luster Spellbook Set</h3>
+              <p class="price"><span class="old">$96.00</span> <span class="new">$62.00</span></p>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="bestseller-card">
+            <div class="product-image">
+              <img src="./img/23.webp" alt="Product 3">
+              <div class="hover-icons">
+                <div class="search-icon">  <i data-lucide="shopping-bag"></i></div>
+                <button class="choice-btn">Choice Options</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="value">VALUE $194</p>
+              <h3>Patisserie Charm Set</h3>
+              <p class="price"><span class="old">$194.00</span> <span class="new">$125.00</span></p>
+            </div>
+          </div>
+
+          <!-- Product 4 -->
+          <div class="bestseller-card">
+            <div class="product-image">
+              <img src="./img/24.webp" alt="Product 4">
+              <div class="hover-icons">
+               <div class="search-icon">  <i data-lucide="shopping-bag"></i></div>
+                <button class="choice-btn">Choice Options</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="value">VALUE $75</p>
+              <h3>Angel Collection</h3>
+              <p class="price"><span class="old">$75.00</span> <span class="new">$50.00</span></p>
+            </div>
+          </div>
+
+          <!-- Product 5 -->
+          <div class="bestseller-card">
+            <div class="product-image">
+              <img src="./img/25.webp" alt="Product 5">
+              <div class="hover-icons">
+               <div class="search-icon">  <i data-lucide="shopping-bag"></i></div>
+                <button class="choice-btn">Choice Options</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="value">VALUE $90</p>
+              <h3>Dreamy Rose Box</h3>
+              <p class="price"><span class="old">$90.00</span> <span class="new">$59.00</span></p>
+            </div>
+          </div>
+
+          <!-- Product 6 -->
+          <div class="bestseller-card">
+            <div class="product-image">
+              <img src="./img/26.webp" alt="Product 6">
+              <div class="hover-icons">
+               <div class="search-icon">  <i data-lucide="shopping-bag"></i></div>
+                <button class="choice-btn">Choice Options</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="value">VALUE $110</p>
+              <h3>Golden Fantasy Set</h3>
+              <p class="price"><span class="old">$110.00</span> <span class="new">$85.00</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button class="carousel-btn next" id="bestsellerNext" aria-label="Next">&#10095;</button>
+    </div>
+  </div>
+
+  <div class="bestseller-right">
+    <img src="./img/20.webp" alt="Bestseller Banner">
+  </div>
+  <script>
+  lucide.createIcons();
+</script>
+</section>
+
+<section class="collections" id="collections">
+  <h2>Explore our collections</h2>
+
+  <div class="collections-previos">
+    <div class="image-item">
+      <div class="image-wrapper">
+        <img src="./img/20250521-135433.webp" alt="">
+        <div class="image-label">Shell's Jewel Collection</div>
+      </div>
+    </div>
+
+    <div class="image-item">
+      <div class="image-wrapper">
+        <img src="./img/img2.webp" alt="">
+        <div class="image-label">Strawberry Collection</div>
+      </div>
+    </div>
+
+    <div class="image-item">
+      <div class="image-wrapper">
+        <img src="./img/img3.webp" alt="">
+        <div class="image-label">Butterfly Collection</div>
+      </div>
+    </div>
+
+    <div class="image-item">
+      <div class="image-wrapper">
+        <img src="./img/img4.webp" alt="">
+        <div class="image-label">Fairytales Collection</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="footer-top">
+    <h3>Sign up for updates:</h3>
+    <p>Be the first to know about new collections and exclusive offers!</p>
+    <form class="subscribe-form">
+      <input type="email" placeholder="Enter email here" required />
+      <button type="submit">→</button>
+    </form>
+  </div>
+
+  <div class="footer-columns">
+    <div class="footer-col">
+      <h4>ABOUT FLOWER KNOWS</h4>
+      <ul>
+        <li><a href="#">Loyalty Program</a></li>
+        <li><a href="#">Brand Story</a></li>
+        <li><a href="#">Affiliate Program</a></li>
+        <li><a href="#">Student Discount</a></li>
+        <li><a href="#">Community</a></li>
+        <li><a href="#">Become a Retailer</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>CUSTOMER CARE</h4>
+      <ul>
+        <li><a href="#">Shipping Policy</a></li>
+        <li><a href="#">Refund & Return Policy</a></li>
+        <li><a href="#">Promotion Terms & Conditions</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms and Conditions</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>CUSTOMER SERVICE</h4>
+      <ul>
+        <li><a href="#">Track Your Order</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Submit a Fake</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col follow-col">
+      <h4>FOLLOW US</h4>
+      <div class="social-icons">
+   <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+  <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+  <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+  <a href="#"><i class="fa-brands fa-instagram"></i></a>
+  <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+  <a href="#"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025, Dasique. All rights reserved.</p>
+  </div>
+</footer>
+<button id="scrollTopBtn" aria-label="Scroll to top">↑</button>
+  <!-- Modal subscribe -->
+  <div class="modal" id="subscribeModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="subscribeTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">✕</button>
+      <h3 id="subscribeTitle">Get A Free Lip Lacquer On Your First Order</h3>
+      <p class="muted">Subscribe and enjoy a free gift with your first purchase.</p>
+      <form id="modalForm">
+        <input type="email" placeholder="Enter your email address" required aria-label="Email">
+        <button class="btn primary">Sign Up</button>
+      </form>
+    </div>
+  </div>
+<!-- 🛒 Cart Modal -->
+<div class="cart-modal" id="cartModal">
+  <div class="cart-content">
+    <button class="close-cart" id="closeCart">✕</button>
+    <h2>Your Cart</h2>
+    <div id="cartItems"></div>
+    <div class="cart-footer">
+      <p>Total: <span id="cartTotal">$0.00</span></p>
+      <button id="checkoutBtn" class="btn primary">Checkout</button>
+    </div>
+  </div>
+</div>
+
+<script src="./s.js"></script>
+</body>
+</html>
+
